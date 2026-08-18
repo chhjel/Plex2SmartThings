@@ -1,3 +1,5 @@
+
+
 # PlexPlus (with Plex2SmartThings)
 
 **Using either a Windows EXE or a Plex custom device type to translate status changes in Plex Media Server and passing these status changes to the Plex Plus SmartThings App to control lighting and switches. Different statuses include Play, Pause, Stop & Trailer**
@@ -57,7 +59,7 @@ A. Download Plex2SmartThings.exe and config.config. (I have also put a ZIP file 
 
 B. Open the config.config file.
 
-C. In config/smartThingsEndpoints fill in your API token and add the APP ID to the endpoint urls from the previous section.
+C. In config/smartThingsEndpoints fill in your API token in the accessToken attribute and add the APP ID to the endpoint urls from the previous section.
 
     <!ENTITY accessToken "123-123-123">
     <!ENTITY appId "abc-abc-abc">
